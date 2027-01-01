@@ -82,11 +82,10 @@ updates:
     labels:
       - 'ci'
       - 'dependencies'
-    # Same reasoning as npm above — a compromised action release is if
-    # anything worse, since actions run with repository credentials.
+    # Wait before opening a PR for a newly-published version. Dependabot does
+    # not support `semver-major-days` for the `github-actions` ecosystem.
     cooldown:
       default-days: 7
-      semver-major-days: 30
     groups:
       # One PR per week for all action bumps (majors included) — green CI is
       # the gate, not human review of each individual tag.
