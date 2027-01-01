@@ -20,8 +20,10 @@ overrides:
   # Keep this loader on the matching stable runtime until astro2tsx upgrades.
   '@napi-rs/wasm-runtime@1.2.4>@emnapi/runtime': '1.11.3'
   'brace-expansion@<5.0.9': '^5.0.9'
+  'domutils@<4.1.0': '^4.1.0'
+  'es-toolkit@<1.54.0': '^1.54.0'
   'fast-uri@<3.1.9': '^3.1.9'
-  'js-yaml@<4.1.1': '^4.1.1'
+  'js-yaml@<4.3.3': '^4.3.3'
   'js-yaml@>=5.0.0 <5.2.1': '^5.2.1'
   'markdown-it@<14.1.1': '^14.1.1'
   'markdown-it@>=15.0.0 <15.0.3': '^15.0.3'
