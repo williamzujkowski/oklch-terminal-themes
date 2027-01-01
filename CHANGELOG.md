@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.11.0] - 2027-01-01
+
+Minor pre-1.0 release: upstream dataset refresh (908 → 961 themes, including two upstream-removed slugs), conservative WCAG contrast serialization, dedicated A/B comparison page and showcase updates, Node 26 / pnpm 12 toolchain, and a Dependabot config fix.
+
 ### Changed
 
 - Sync upstream color schemes (908 → 961 themes): add 55 theme slugs and
@@ -42,6 +46,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
+- Remove unsupported `semver-major-days` cooldown key from the `github-actions` entry in `.github/dependabot.yml`.
 - Preserve keyboard focus and inspector disclosure state across comparison
   refreshes and responsive pane changes.
 - Keep mobile specimen positions aligned when one pane's palette is expanded,
@@ -986,7 +991,8 @@ All three accessibility themes clear `wcag-aaa` + `ansi-legible`. Three of four 
 - ΔE2000 round-trip gate (< 1.0), duplicate-slug guard, pinned upstream SHA in every record.
 - Public API: `themeToCssVars`, `convertHexToColor`, `roundTripDeltaE`, `hexFromOklch`, `classifyTheme`, `toSlug`, all Zod schemas.
 
-[Unreleased]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.10.0...HEAD
+[Unreleased]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.11.0...HEAD
+[0.11.0]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/williamzujkowski/oklch-terminal-themes/compare/v0.8.0...v0.8.1
