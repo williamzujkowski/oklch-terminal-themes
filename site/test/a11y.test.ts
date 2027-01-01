@@ -47,10 +47,6 @@ const JSDOM_CANNOT_RESOLVE = new Map<string, string>([
     'page-has-heading-one',
     'same visibility limitation. Covered deterministically by "has exactly one h1".',
   ],
-  [
-    'aria-valid-attr-value',
-    'the combobox\'s `aria-controls` points at the listbox, which ships `hidden`; jsdom cannot resolve visibility so axe declines to rule on whether the reference is live. The reference itself is checked deterministically by "every ARIA id reference resolves".',
-  ],
 ]);
 
 // How many theme options to leave in the listbox before running axe.
