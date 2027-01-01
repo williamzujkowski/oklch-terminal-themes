@@ -8,6 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Sync upstream color schemes (908 → 961 themes): add 55 theme slugs and
+  incorporate upstream recolours to 45 existing themes using the pinned
+  `.upstream-shas.json` snapshots and the current conservative WCAG pipeline.
+- **Breaking (pre-1.0, for v0.11.0):** Remove `lumina-quartz-dark-contrast` and
+  `lumina-quartz-light-contrast`, which upstream (`iTerm2-Color-Schemes`) no
+  longer provides. Consumers importing those per-theme JSON, CSS, scheme, or
+  token paths should migrate to `lumina-quartz-dark` or `lumina-quartz-light`.
 - Restore the main page to one theme with all five visual demos; move terminal-first A/B comparison to its own page, preserve old comparison links, and check both routes for structural accessibility.
 - Keep previous/next/random controls compact, show filter status when active, and retain all existing search and selection controls.
 - Adapt editor, dashboard and chart samples to their pane width; give expanded chart values readable columns and keep detailed diagnostics behind disclosures.

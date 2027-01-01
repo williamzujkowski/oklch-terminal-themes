@@ -8,7 +8,7 @@ This file is the equivalent of what Codex/OpenCode call `AGENTS.md` and what Cla
 
 ## What this repo is
 
-`@williamzujkowski/oklch-terminal-themes` — a canonical dataset of <!-- theme-count -->908<!-- /theme-count --> terminal color schemes, published as an npm package + static JSON API, and an Astro showcase. Users compare the same live UI samples across palettes instead of comparing screenshots. OKLCH lightness/chroma/hue and the derived metrics explain the palette; they do not guarantee accessibility of every UI built from it.
+`@williamzujkowski/oklch-terminal-themes` — a canonical dataset of <!-- theme-count -->961<!-- /theme-count --> terminal color schemes, published as an npm package + static JSON API, and an Astro showcase. Users compare the same live UI samples across palettes instead of comparing screenshots. OKLCH lightness/chroma/hue and the derived metrics explain the palette; they do not guarantee accessibility of every UI built from it.
 
 Read `sources.json` for the active sources, including native themes. Upstream licenses vary; [README Attribution](./README.md#attribution) and [NOTICE](./NOTICE) carry the current attribution and license texts.
 
